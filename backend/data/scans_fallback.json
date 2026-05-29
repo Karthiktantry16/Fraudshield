@@ -1,0 +1,128 @@
+[
+  {
+    "id": 14,
+    "type": "url",
+    "input_text": "http://free-lottery-gift.info/claim",
+    "risk_score": 85,
+    "status": "Dangerous",
+    "explanation": "DO NOT CLICK THIS LINK! This web address has a extremely high risk of being a scam. Indicators show it Lacks secure connection (uses 'http' instead of 'https'). Also, it Uses a cheap/suspicious web domain ending (.info), commonly registered by hackers. Also, it Contains urgent/phishing keywords in the address: free, gift. Cybercriminals create pages that look exactly like your bank or service to steal your passwords and drain your money.",
+    "created_at": "2026-05-29T06:47:27.998Z"
+  },
+  {
+    "id": 13,
+    "type": "url",
+    "input_text": "https://www.onlinesbi.sbi",
+    "risk_score": 4,
+    "status": "Safe",
+    "explanation": "This URL looks clean. It uses secure HTTPS encryption and shows no typical patterns of typosquatting or malicious brand spoofing.",
+    "created_at": "2026-05-29T06:47:25.099Z"
+  },
+  {
+    "id": 12,
+    "type": "message",
+    "input_text": "Hi Rajesh, are you available for the project review meeting tomorrow at 11 AM? Please bring the budget PDF.",
+    "risk_score": 1,
+    "status": "Safe",
+    "explanation": "No indicators of phishing or fraud found. The text patterns match typical safe communications.",
+    "created_at": "2026-05-29T06:47:17.712Z"
+  },
+  {
+    "id": 11,
+    "type": "message",
+    "input_text": "Mom, my phone got broken, this is my temporary number. I urgently need to pay Rs. 4,999 to this shop UPI: mom.help@upi. Please transfer now.",
+    "risk_score": 95,
+    "status": "Fraud",
+    "explanation": "High risk of fraud detected! This message uses high-urgency words and suspicious links commonly designed to steal your credentials or money.",
+    "created_at": "2026-05-29T06:24:06.348Z"
+  },
+  {
+    "id": 10,
+    "type": "message",
+    "input_text": "Dear Customer, your SBI card points worth Rs.9,500 will expire today. Update KYC immediately at https://onlinesbi-points.xyz to claim your reward.",
+    "risk_score": 98,
+    "status": "Fraud",
+    "explanation": "This is a bank phishing scam. Attackers are trying to steal your bank login credentials or card numbers by threatening to freeze your account.",
+    "created_at": "2026-05-29T06:24:04.032Z"
+  },
+  {
+    "id": 9,
+    "type": "message",
+    "input_text": "ALERT: Your electricity bill is unpaid. Power supply will be disconnected at 9:30 PM tonight. Pay immediately or call electricity executive at 9876543210.",
+    "risk_score": 92,
+    "status": "Fraud",
+    "explanation": "This is an utility bill scam. They are creating fake urgency to frighten you into sending money immediately via a phone call or quick link.",
+    "created_at": "2026-05-29T06:24:00.278Z"
+  },
+  {
+    "id": 8,
+    "type": "url",
+    "input_text": "https://amAzon.com",
+    "risk_score": 4,
+    "status": "Safe",
+    "explanation": "This URL looks clean. It uses secure HTTPS encryption and shows no typical patterns of typosquatting or malicious brand spoofing.",
+    "created_at": "2026-05-29T06:22:17.672Z"
+  },
+  {
+    "id": 7,
+    "type": "url",
+    "input_text": "https://go0gle.com",
+    "risk_score": 4,
+    "status": "Safe",
+    "explanation": "This URL looks clean. It uses secure HTTPS encryption and shows no typical patterns of typosquatting or malicious brand spoofing.",
+    "created_at": "2026-05-29T06:21:57.575Z"
+  },
+  {
+    "id": 6,
+    "type": "url",
+    "input_text": "https://go0gle.com",
+    "risk_score": 4,
+    "status": "Safe",
+    "explanation": "This URL looks clean. It uses secure HTTPS encryption and shows no typical patterns of typosquatting or malicious brand spoofing.",
+    "created_at": "2026-05-29T06:21:54.942Z"
+  },
+  {
+    "id": 5,
+    "type": "url",
+    "input_text": "http://go0gle.com",
+    "risk_score": 15,
+    "status": "Safe",
+    "explanation": "This URL looks clean. It uses secure HTTPS encryption and shows no typical patterns of typosquatting or malicious brand spoofing.",
+    "created_at": "2026-05-29T06:21:38.445Z"
+  },
+  {
+    "id": 4,
+    "type": "url",
+    "input_text": "http://goOgle.com",
+    "risk_score": 15,
+    "status": "Safe",
+    "explanation": "This URL looks clean. It uses secure HTTPS encryption and shows no typical patterns of typosquatting or malicious brand spoofing.",
+    "created_at": "2026-05-29T06:21:32.111Z"
+  },
+  {
+    "id": 3,
+    "type": "message",
+    "input_text": "Congratulations You have won lottery",
+    "risk_score": 81,
+    "status": "Fraud",
+    "explanation": "This is a lottery/reward scam. They are attempting to lure you with money to trick you into paying a fake registration fee or sharing private data.",
+    "created_at": "2026-05-29T06:15:51.724Z"
+  },
+  {
+    "id": 2,
+    "type": "message",
+    "input_text": "My name is Tarun\nYou have won lottery",
+    "risk_score": 74,
+    "status": "Fraud",
+    "explanation": "This is a lottery/reward scam. They are attempting to lure you with money to trick you into paying a fake registration fee or sharing private data.",
+    "created_at": "2026-05-29T05:37:41.342Z"
+  },
+  {
+    "id": 1,
+    "type": "message",
+    "input_text": "You have won a lottery\nc",
+    "risk_score": 74,
+    "status": "Fraud",
+    "explanation": "This is a lottery/reward scam. They are attempting to lure you with money to trick you into paying a fake registration fee or sharing private data.",
+    "created_at": "2026-05-29T05:35:41.517Z"
+  }
+]
